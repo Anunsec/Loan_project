@@ -1,0 +1,79 @@
+// LoanSys360 — Global Styles
+// Override Bootstrap variables BEFORE importing Bootstrap
+$primary:       #0d6efd;
+$secondary:     #6c757d;
+$success:       #198754;
+$danger:        #dc3545;
+$warning:       #ffc107;
+$info:          #0dcaf0;
+$font-family-base: 'Inter', sans-serif;
+
+// Additional customization
+$border-radius: 0.5rem;
+$card-border-radius: 0.75rem;
+
+// Import full Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+// ── Global Custom Styles ──
+
+html, body {
+  height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #f4f6f9;
+}
+
+// Scrollbar styling
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c9d2;
+  border-radius: 3px;
+}
+
+// Card hover effect
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.card-hover {
+  transition: all 0.2s ease-in-out;
+}
+
+// Table header styling
+.table thead th {
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+// Form validation colors
+.form-control.is-invalid,
+.form-select.is-invalid {
+  border-color: $danger;
+}
+
+// Cursor pointer for clickable elements
+.cursor-pointer {
+  cursor: pointer;
+}
+
+// Badge sizing
+.badge {
+  font-weight: 500;
+}
+
+// Sidebar active state
+.nav-link.active {
+  font-weight: 600;
+}
